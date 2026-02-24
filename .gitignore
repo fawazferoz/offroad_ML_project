@@ -1,0 +1,16 @@
+# Ignore dataset folders
+train/
+val/
+train_stats/
+
+# Ignore model files
+*.pth
+
+# Ignore cache
+__pycache__/
+*.pyc
+
+# Ignore images
+*.png
+*.jpg
+*.jpeg

@@ -1,0 +1,6 @@
+{
+    "n_train": 2857,
+    "n_val": 317,
+    "num_classes": 10,
+    "mean_inference_time_ms": 19517.57710799575
+}
